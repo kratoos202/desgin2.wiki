@@ -11,3 +11,4 @@ the lecture is ..
 |hard|meduim|easy|
 
 ![download](https://github.com/kratoos202/desgin2/assets/163130603/777fefa5-4748-4a06-b6d2-7c3e448929d1)
+![425c5785bc990d466f225a37c24ace86](https://github.com/kratoos202/desgin2/assets/163130603/c5286b32-13ff-4753-ae1f-58b794032000)
