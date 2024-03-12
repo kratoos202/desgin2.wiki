@@ -10,3 +10,4 @@ the lecture is ..
 ---|---|---
 |hard|meduim|easy|
 
+![download](https://github.com/kratoos202/desgin2/assets/163130603/777fefa5-4748-4a06-b6d2-7c3e448929d1)
